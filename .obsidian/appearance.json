@@ -1,5 +1,6 @@
 {
   "cssTheme": "Minimal",
   "accentColor": "",
-  "theme": "moonstone"
+  "theme": "moonstone",
+  "showRibbon": true
 }
